@@ -87,7 +87,7 @@ cfg_server_core! {
 
 cfg_proc_macros! {
 	pub use jsonrpsee_proc_macros as proc_macros;
-	pub use tracing;
+	pub use jsonrpsee_server::tracing;
 }
 
 cfg_types! {

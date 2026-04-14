@@ -53,3 +53,10 @@ rustdoc-args = ["--cfg", "docsrs"]
 
 [package.metadata.playground]
 all-features = true
+
+[patch.crates-io]
+rustls = { git = "https://github.com/wasix-org/rustls.git", branch = "wasix-0.23.31" }
+ring = {git = "https://github.com/wasix-org/ring", branch = "0.17.7"}
+hyper = { git = "https://github.com/wasix-org/hyper", branch = "v0.14.28" }
+tokio-rustls = { git = "https://github.com/wasix-org/tokio-rustls.git", branch = "main" }
+h2 = { git = "https://github.com/wasix-org/h2", branch = "wasix-0.4.12" }
